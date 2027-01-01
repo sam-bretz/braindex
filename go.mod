@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/modelcontextprotocol/go-sdk v1.8.0
-	github.com/razvandimescu/gopdf v0.11.2
+	github.com/razvandimescu/gopdf v0.15.0
 	golang.org/x/net v0.62.0
 	modernc.org/sqlite v1.61.1
 )
